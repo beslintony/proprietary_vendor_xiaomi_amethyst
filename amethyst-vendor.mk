@@ -871,12 +871,14 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-charge.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-charge.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-chg-only.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-chg-only.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-class0.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-class0.conf \
+    vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-dolbyvision.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-dolbyvision.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-demo-ind-4k.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-demo-ind-4k.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-demo-ind-camera.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-demo-ind-camera.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-demo-ind-cclassvideo.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-demo-ind-cclassvideo.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-demo-ind-cgame.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-demo-ind-cgame.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-demo-ind-chg-only.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-demo-ind-chg-only.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-demo-ind-class0.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-demo-ind-class0.conf \
+    vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-demo-ind-dolbyvision.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-demo-ind-dolbyvision.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-demo-ind-highfps.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-demo-ind-highfps.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-demo-ind-hp-mgame.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-demo-ind-hp-mgame.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-demo-ind-hp-normal.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-demo-ind-hp-normal.conf \
@@ -898,6 +900,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-gl-cgame.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-gl-cgame.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-gl-chg-only.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-gl-chg-only.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-gl-class0.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-gl-class0.conf \
+    vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-gl-dolbyvision.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-gl-dolbyvision.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-gl-highfps.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-gl-highfps.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-gl-hp-mgame.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-gl-hp-mgame.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-gl-hp-normal.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-gl-hp-normal.conf \
@@ -923,6 +926,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-in-cgame.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-in-cgame.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-in-chg-only.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-in-chg-only.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-in-class0.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-in-class0.conf \
+    vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-in-dolbyvision.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-in-dolbyvision.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-in-highfps.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-in-highfps.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-in-hp-mgame.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-in-hp-mgame.conf \
     vendor/xiaomi/amethyst/proprietary/odm/etc/thermal-in-hp-normal.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-in-hp-normal.conf \
